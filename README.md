@@ -123,6 +123,7 @@ timeline
     2026 : FreeBSD 15.1 and 15.2
          : Continued FreeBSD 15 development
          : Security and maintenance improvements
+         : Modern package and system-management ecosystem
 ```
 
 ## 📖 Contents
